@@ -1,0 +1,3 @@
+target = org.example.MainKt
+classpath = build/classes/kotlin/main
+listener = gov.nasa.jpf.listener.PreciseRaceDetector
