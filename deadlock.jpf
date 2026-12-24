@@ -1,0 +1,2 @@
+target = org.example.deadlock.DeadlockDemoKt
+classpath = build/classes/kotlin/main

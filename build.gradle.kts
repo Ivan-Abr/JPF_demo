@@ -31,3 +31,10 @@ kotlin {
 tasks.test {
     useJUnitPlatform()
 }
+
+tasks.register<Exec>("jpf") {
+    group = "verification"
+    dependsOn("classes")
+    environment("SKIP_BUILD", "1")
+    commandLine("bash", "jpf.sh", "race.jpf")
+}

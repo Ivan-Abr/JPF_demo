@@ -1,0 +1,2 @@
+target = org.example.buffer.BufferDemoKt
+classpath = build/classes/kotlin/main

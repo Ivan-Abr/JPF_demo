@@ -25,7 +25,6 @@ fun main(args: Array<String>) {
     t1.join()
     t2.join()
 
-    // Ожидаем 2, но при неудачном порядке потоков получится 1 (потерянное обновление)
     if (counter.value != 2) {
         throw IllegalStateException("Lost update: counter != 2")
     }
